@@ -1,5 +1,5 @@
 # Tommaso Dognini 👋
-I hold a Bachelor's degree in Computer Engineering from [Politecnico di Milano](https://www.polimi.it/) and I am currently a first-year **Master's student in Computer Science and Engineering**.
+I hold a Bachelor's degree in Computer Engineering from [Politecnico di Milano](https://www.polimi.it/) and I am currently a second-year **Master's student in Computer Science and Engineering**.
 
 
 
