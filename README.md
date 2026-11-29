@@ -8,9 +8,14 @@ Computer engineer from [Politecnico di Milano](https://www.polimi.it), now in th
 - 🏢 **Lyotech** (PoliMi spin-off) — I write and maintain the company's servers and manage its infrastructure: cloud and on-premise GPU servers, a fleet of Raspberry Pi gateways and their automated deployment; developer of [BRIDGe](https://tommasodognini.com/work/bridge), [Domestico Edgar](https://tommasodognini.com/work/edgar) and [Argos](https://tommasodognini.com/work/argos)
 - 🌊 **GasWake** — sole developer of the club's [FastAPI + MongoDB server](https://tommasodognini.com/work/gaswake-server) (300+ endpoints), customer app and staff app
 - 🛰️ **ESA Astro Pi** — our code ran aboard the International Space Station ([F2D2](https://github.com/tommaso-dognini/astroPi_F2D2))
-- 🎓 **PoliMi** — distributed systems, optimisation, software engineering, and an open-source app for students: [PoliDesk](https://github.com/tommaso-dognini/polidesk)
+- 🎓 **Politecnico di Milano** — M.Sc. in Computer Science and Engineering, after the B.Sc. in Computer Engineering (2022–2025)
+- 🛠️ **Open source** — [PoliDesk](https://github.com/tommaso-dognini/polidesk), a desktop app that downloads and transcribes PoliMi lectures locally
 
-**Strong in** Python · C / C++ · Java · Docker & Linux servers · React / React Native / Expo — **getting started with** Rust · CUDA
+| | |
+|---|---|
+| **Languages** | Python · C / C++ · Java — learning Rust and CUDA |
+| **Backend & infrastructure** | FastAPI · MongoDB · PostgreSQL · Docker · Linux servers · AWS · Nginx |
+| **Web & mobile** | React · React Native · Expo · Next.js |
 
 **[tommasodognini.com](https://tommasodognini.com)** · [LinkedIn](https://www.linkedin.com/in/tommaso-dognini-211833291) · [CV](https://tommasodognini.com/Tommaso_Dognini_CV.pdf) · tommaso.dognini@gmail.com
 
